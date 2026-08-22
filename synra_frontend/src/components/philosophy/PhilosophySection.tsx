@@ -14,9 +14,9 @@ export const PhilosophySection: React.FC = () => {
   })
 
   return (
-    <section id="philosophy" className="py-28 md:py-44 bg-[#F7E9DE] text-[#515559] relative overflow-hidden border-b border-[#515559]/12">
+    <section id="philosophy" className="py-28 md:py-44 bg-[var(--color-bg-main)] text-[var(--color-text-primary)] relative overflow-hidden border-b border-[var(--color-text-primary)]/12">
       {/* Background Soft Glow Orbs */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[900px] h-[600px] bg-gradient-to-tr from-[#FFBE98]/25 via-[#F0BBB4]/20 to-[#FFF7F2]/30 rounded-full blur-[180px] pointer-events-none" />
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[900px] h-[600px] bg-gradient-to-tr from-[var(--color-accent-primary)]/25 via-[var(--color-accent-secondary)]/20 to-[var(--color-bg-surface)]/30 rounded-full blur-[180px] pointer-events-none" />
 
       {/* Subtle Grid Canvas */}
       <div className="absolute inset-0 bg-grid-pattern opacity-40 pointer-events-none" />
@@ -32,33 +32,33 @@ export const PhilosophySection: React.FC = () => {
 
           {/* Large Motto Display */}
           <div className="text-center space-y-6">
-            <h2 className="font-serif font-bold text-5xl sm:text-7xl md:text-8xl lg:text-9xl text-[#2A2D30] tracking-tight leading-[0.95] select-none">
+            <h2 className="font-serif font-bold text-5xl sm:text-7xl md:text-8xl lg:text-9xl text-[var(--color-text-heading)] tracking-tight leading-[0.95] select-none">
               Synergy. <br />
-              <span className="italic font-normal text-[#2A2D30]">Strategy.</span> <br />
+              <span className="italic font-normal text-[var(--color-text-heading)]">Strategy.</span> <br />
               Results.
             </h2>
           </div>
 
           {/* Business Growth Narrative */}
           <div className="pt-8 max-w-3xl mx-auto space-y-8 text-center">
-            <Typography variant="body-lg" className="text-[#2A2D30] text-xl sm:text-2xl md:text-3xl font-serif leading-relaxed">
+            <Typography variant="body-lg" className="text-[var(--color-text-heading)] text-xl sm:text-2xl md:text-3xl font-serif leading-relaxed">
               “A website shouldn't just look great — it must work as a 24/7 lead generation engine for your business.”
             </Typography>
 
-            <Typography variant="body-md" className="text-[#515559] text-base sm:text-lg font-normal leading-relaxed max-w-2xl mx-auto">
+            <Typography variant="body-md" className="text-[var(--color-text-primary)] text-base sm:text-lg font-normal leading-relaxed max-w-2xl mx-auto">
               SYNRA connects website engineering, local search optimization, content strategy, and ongoing management into one reliable growth system. We focus on clear messaging, high search rankings, and predictable customer acquisition.
             </Typography>
 
-            <div className="pt-4 flex flex-wrap items-center justify-center gap-6 font-mono text-xs text-[#515559] uppercase tracking-widest font-semibold">
+            <div className="pt-4 flex flex-wrap items-center justify-center gap-6 font-mono text-xs text-[var(--color-text-primary)] uppercase tracking-widest font-semibold">
               <span className="flex items-center gap-2">
-                <CheckCircle2 className="w-4 h-4 text-[#EA785B]" />
+                <CheckCircle2 className="w-4 h-4 text-[var(--color-accent-highlight)]" />
                 Web Engineering
               </span>
-              <span className="text-[#EA785B]">•</span>
+              <span className="text-[var(--color-accent-highlight)]">•</span>
               <span>Search SEO</span>
-              <span className="text-[#EA785B]">•</span>
+              <span className="text-[var(--color-accent-highlight)]">•</span>
               <span>Local Dominance</span>
-              <span className="text-[#EA785B]">•</span>
+              <span className="text-[var(--color-accent-highlight)]">•</span>
               <span>Ongoing Operations</span>
             </div>
           </div>

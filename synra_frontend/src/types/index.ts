@@ -1,4 +1,4 @@
-import { ReactNode } from 'react'
+import type { ReactNode } from 'react'
 
 export type ComponentSize = 'sm' | 'md' | 'lg' | 'xl'
 export type ButtonVariant = 'primary' | 'secondary' | 'outline' | 'ghost' | 'link'

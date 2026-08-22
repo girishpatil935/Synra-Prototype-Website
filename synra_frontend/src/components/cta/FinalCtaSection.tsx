@@ -1,6 +1,5 @@
 import React from 'react'
 import { Container } from '@/components/ui/Container'
-import { Typography } from '@/components/ui/Typography'
 import { Button } from '@/components/ui/Button'
 import { Badge } from '@/components/ui/Badge'
 import { useGsapReveal } from '@/hooks/useGsapReveal'
@@ -20,9 +19,9 @@ export const FinalCtaSection: React.FC<FinalCtaSectionProps> = ({ onStartProject
   })
 
   return (
-    <section id="contact" className="py-28 md:py-44 bg-[#F7E9DE] text-[#515559] relative overflow-hidden border-b border-[#515559]/12">
+    <section id="contact" className="py-28 md:py-44 bg-[var(--color-bg-main)] text-[var(--color-text-primary)] relative overflow-hidden border-b border-[var(--color-text-primary)]/12">
       {/* Ambient Warm Glow Orbs */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[850px] h-[550px] bg-gradient-to-tr from-[#FFBE98]/35 via-[#F0BBB4]/25 to-[#FFF7F2]/40 rounded-full blur-[170px] pointer-events-none" />
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[850px] h-[550px] bg-gradient-to-tr from-[var(--color-accent-primary)]/35 via-[var(--color-accent-secondary)]/25 to-[var(--color-bg-surface)]/40 rounded-full blur-[170px] pointer-events-none" />
 
       {/* Subtle Grid Canvas */}
       <div className="absolute inset-0 bg-grid-pattern opacity-40 pointer-events-none" />
@@ -38,11 +37,11 @@ export const FinalCtaSection: React.FC<FinalCtaSectionProps> = ({ onStartProject
 
           {/* Business Call-to-Action Headline */}
           <div className="space-y-2">
-            <h2 className="font-serif font-bold text-5xl sm:text-7xl md:text-8xl lg:text-[100px] xl:text-[112px] text-[#2A2D30] tracking-tight leading-[0.94] select-none">
+            <h2 className="font-serif font-bold text-5xl sm:text-7xl md:text-8xl lg:text-[100px] xl:text-[112px] text-[var(--color-text-heading)] tracking-tight leading-[0.94] select-none">
               READY TO GROW <br />
-              <span className="italic font-normal text-[#2A2D30] relative inline-block">
+              <span className="italic font-normal text-[var(--color-text-heading)] relative inline-block">
                 YOUR BUSINESS
-                <span className="absolute bottom-2 left-0 right-0 h-[4px] bg-gradient-to-r from-[#EA785B] to-[#FFBE98] rounded-full opacity-80" />
+                <span className="absolute bottom-2 left-0 right-0 h-[4px] bg-gradient-to-r from-[var(--color-accent-highlight)] to-[var(--color-accent-primary)] rounded-full opacity-80" />
               </span>{' '}
               <br />
               ONLINE?
@@ -50,7 +49,7 @@ export const FinalCtaSection: React.FC<FinalCtaSectionProps> = ({ onStartProject
           </div>
 
           {/* Supporting Business Narrative */}
-          <p className="font-sans text-lg sm:text-xl md:text-2xl text-[#515559] max-w-2xl mx-auto font-normal leading-relaxed">
+          <p className="font-sans text-lg sm:text-xl md:text-2xl text-[var(--color-text-primary)] max-w-2xl mx-auto font-normal leading-relaxed">
             Let's discuss how SYNRA can build your professional website, rank your business on Google, and manage your ongoing digital growth.
           </p>
 
@@ -72,7 +71,7 @@ export const FinalCtaSection: React.FC<FinalCtaSectionProps> = ({ onStartProject
               onClick={() => {
                 window.location.href = `mailto:${SITE_META.email}?subject=SYNRA%20Business%20Growth%20Inquiry`
               }}
-              icon={<MessageSquare className="w-5 h-5 text-[#EA785B]" />}
+              icon={<MessageSquare className="w-5 h-5 text-[var(--color-accent-highlight)]" />}
               className="min-w-[220px]"
             >
               Talk to SYNRA
@@ -80,9 +79,9 @@ export const FinalCtaSection: React.FC<FinalCtaSectionProps> = ({ onStartProject
           </div>
 
           {/* Direct Email Indicator */}
-          <div className="pt-6 font-mono text-xs text-[#515559] flex items-center justify-center gap-2">
-            <Sparkles className="w-4 h-4 text-[#EA785B]" />
-            <span>DIRECT INQUIRIES: <strong className="text-[#2A2D30]">{SITE_META.email}</strong></span>
+          <div className="pt-6 font-mono text-xs text-[var(--color-text-primary)] flex items-center justify-center gap-2">
+            <Sparkles className="w-4 h-4 text-[var(--color-accent-highlight)]" />
+            <span>DIRECT INQUIRIES: <strong className="text-[var(--color-text-heading)]">{SITE_META.email}</strong></span>
           </div>
         </div>
       </Container>

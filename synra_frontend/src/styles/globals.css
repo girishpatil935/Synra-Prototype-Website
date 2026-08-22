@@ -2,22 +2,45 @@
 
 @layer base {
   :root {
-    /* SYNRA Production Visual Identity Design Tokens */
-    --color-bg-main: #F7E9DE;        /* Albescent White — MAIN GLOBAL WEBSITE CANVAS */
-    --color-bg-surface: #FFF7F2;     /* Warm Surface — Optional subtle elevated contrast */
-    --color-bg-card: #FFFFFF;        /* Pure White — Intentional elevated surfaces */
-    
-    --color-text-heading: #2A2D30;   /* Deep Blue Coal — Major Headings / High Contrast */
-    --color-text-primary: #515559;   /* Blue Coal — Primary Body Text */
-    --color-text-muted: #7D8186;     /* Muted Label Text */
-    
-    --color-accent-primary: #FFBE98; /* Peach Fuzz — Primary CTAs, highlights & selected interactive elements */
-    --color-accent-secondary: #F0BBB4; /* Spanish Pink — Secondary accent only (sparingly) */
-    --color-accent-highlight: #EA785B; /* Terra Cotta — Small highlights, hovers & emphasis */
-    
+    /* warm-neutral (default) */
+    --color-bg-main: #F4E8DA;
+    --color-bg-surface: #FBF4EC;
+    --color-bg-card: #FFFFFF;
+
+    --color-text-heading: #2B2420;
+    --color-text-primary: #5C5349;
+    --color-text-muted: #8C8073;
+
+    --color-accent-primary: #E9B98A;
+    --color-accent-secondary: #D9A9A0;
+    --color-accent-highlight: #B85826;
+
+    /* supporting tokens for translucent surfaces */
+    --color-glass-panel-bg: rgba(255, 255, 255, 0.85);
+    --color-glass-nav-bg: rgba(244, 232, 218, 0.92);
+    --color-border-soft: rgba(92, 83, 73, 0.12);
+
     --font-serif: 'Cormorant Garamond', 'DM Serif Display', Georgia, serif;
     --font-sans: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
     --font-mono: 'JetBrains Mono', monospace;
+  }
+
+  [data-theme="cool"] {
+    --color-bg-main: #E4E6E2;
+    --color-bg-surface: #EFF1EE;
+    --color-bg-card: #FFFFFF;
+
+    --color-text-heading: #22262A;
+    --color-text-primary: #52585A;
+    --color-text-muted: #7E8888;
+
+    --color-accent-primary: #9BB4AE;
+    --color-accent-secondary: #A9BFBA;
+    --color-accent-highlight: #375C57;
+
+    --color-glass-panel-bg: rgba(255, 255, 255, 0.85);
+    --color-glass-nav-bg: rgba(228, 230, 226, 0.92);
+    --color-border-soft: rgba(82, 88, 90, 0.12);
   }
 
   body {
@@ -25,6 +48,7 @@
     color: var(--color-text-primary);
     font-family: var(--font-sans);
     overflow-x: hidden;
+    transition: background-color .4s ease, color .4s ease;
   }
 
   h1, h2, h3, h4, h5, h6 {
@@ -44,40 +68,40 @@
   font-family: var(--font-mono);
 }
 
-/* Glass Panels integrated into Albescent White Canvas */
+/* Glass Panels integrated into Canvas */
 .glass-panel {
-  background: rgba(255, 255, 255, 0.85);
+  background: var(--color-glass-panel-bg);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-  border: 1px solid rgba(81, 85, 89, 0.12);
+  border: 1px solid var(--color-border-soft);
 }
 
 .glass-nav {
-  background: rgba(247, 233, 222, 0.92);
+  background: var(--color-glass-nav-bg);
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
-  border-bottom: 1px solid rgba(81, 85, 89, 0.1);
+  border-bottom: 1px solid var(--color-border-soft);
 }
 
-/* Subtle Albescent Grid Pattern */
+/* Subtle Grid Pattern */
 .bg-grid-pattern {
   background-size: 40px 40px;
   background-image: 
-    linear-gradient(to right, rgba(81, 85, 89, 0.04) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(81, 85, 89, 0.04) 1px, transparent 1px);
+    linear-gradient(to right, var(--color-border-soft) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--color-border-soft) 1px, transparent 1px);
 }
 
-/* Custom Albescent Scrollbar */
+/* Custom Scrollbar */
 ::-webkit-scrollbar {
   width: 8px;
 }
 ::-webkit-scrollbar-track {
-  background: #F7E9DE;
+  background: var(--color-bg-main);
 }
 ::-webkit-scrollbar-thumb {
-  background: rgba(81, 85, 89, 0.25);
+  background: var(--color-border-soft);
   border-radius: 4px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #FFBE98;
+  background: var(--color-accent-primary);
 }

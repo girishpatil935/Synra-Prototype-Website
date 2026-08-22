@@ -58,7 +58,7 @@ export const PORTFOLIO_PROJECTS = [
     description:
       'Engineered a modern web platform and local search architecture that increased qualified inbound customer inquiries by 140%.',
     image: '/images/kronos.jpg',
-    fallbackGradient: 'from-[#2A2D30] to-[#515559]',
+    fallbackGradient: 'from-[var(--color-text-heading)] to-[var(--color-text-primary)]',
     aspectRatio: 'aspect-[16/9] md:aspect-[21/9]',
   },
   {
@@ -69,7 +69,7 @@ export const PORTFOLIO_PROJECTS = [
     description:
       'Designed a high-conversion digital showcase and local search presence for a premier architecture firm.',
     image: '/images/aura.jpg',
-    fallbackGradient: 'from-[#F0BBB4]/40 to-[#FFBE98]/30',
+    fallbackGradient: 'from-[var(--color-accent-secondary)]/40 to-[var(--color-accent-primary)]/30',
     aspectRatio: 'aspect-[4/3] md:aspect-[5/4]',
   },
   {
@@ -80,7 +80,7 @@ export const PORTFOLIO_PROJECTS = [
     description:
       'Built an institutional client portal and high-speed web application with ongoing SEO management.',
     image: '/images/solaris.jpg',
-    fallbackGradient: 'from-[#515559] to-[#2A2D30]',
+    fallbackGradient: 'from-[var(--color-text-primary)] to-[var(--color-text-heading)]',
     aspectRatio: 'aspect-[4/3] md:aspect-[16/10]',
   },
   {
@@ -91,7 +91,7 @@ export const PORTFOLIO_PROJECTS = [
     description:
       'Created custom landing pages and content systems optimized to acquire clinical trial partners.',
     image: '/images/valence.jpg',
-    fallbackGradient: 'from-[#FFBE98]/30 to-[#F0BBB4]/30',
+    fallbackGradient: 'from-[var(--color-accent-primary)]/30 to-[var(--color-accent-secondary)]/30',
     aspectRatio: 'aspect-[16/9]',
   },
 ]
@@ -110,7 +110,7 @@ export const SERVICE_PILLARS = [
       'Brand Identity Systems',
       'Google Business Setup',
     ],
-    accentColor: '#FFBE98',
+    accentColor: 'var(--color-accent-primary)',
   },
   {
     number: '02',
@@ -125,7 +125,7 @@ export const SERVICE_PILLARS = [
       'Instagram & LinkedIn Growth',
       'Content & Performance Analytics',
     ],
-    accentColor: '#F0BBB4',
+    accentColor: 'var(--color-accent-secondary)',
   },
   {
     number: '03',
@@ -140,7 +140,7 @@ export const SERVICE_PILLARS = [
       'Regular Content Updates',
       '24/7 Performance Monitoring',
     ],
-    accentColor: '#EA785B',
+    accentColor: 'var(--color-accent-highlight)',
   },
 ]
 
@@ -189,38 +189,38 @@ export const PROCESS_STEPS = [
 
 export const TEAM_MEMBERS = [
   {
-    name: 'Alex Rivers',
-    role: 'Founder & Tech Lead',
+    name: 'Harshit Mishra',
+    role: 'Founder',
     focus: 'Web Platforms & Digital Growth Strategy',
-    initials: 'AR',
+    initials: 'HM',
     icon: Compass,
   },
   {
-    name: 'Elena Vance',
-    role: 'Brand & UX Lead',
+    name: 'Khush',
+    role: 'Co-Founder',
     focus: 'Professional Websites & Visual Identity',
-    initials: 'EV',
+    initials: 'K',
     icon: Code,
   },
   {
-    name: 'Marcus Chen',
-    role: 'SEO & Search Lead',
+    name: 'Vastal Telang',
+    role: 'CEO',
     focus: 'Google Ranking & Local Search Dominance',
-    initials: 'MC',
+    initials: 'VT',
     icon: Zap,
   },
   {
-    name: 'Sarah Jenkins',
-    role: 'Content & Operations Lead',
+    name: 'Girish Patil',
+    role: 'Employee',
     focus: 'Social Media & Ongoing Management',
-    initials: 'SJ',
+    initials: 'GP',
     icon: Bot,
   },
   {
-    name: 'David Ross',
-    role: 'Web Operations Architect',
+    name: 'Prathamesh Chuamwal',
+    role: 'Employee',
     focus: 'Website Maintenance & Security',
-    initials: 'DR',
+    initials: 'PC',
     icon: ShieldCheck,
   },
 ]

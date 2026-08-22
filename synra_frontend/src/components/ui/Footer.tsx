@@ -51,24 +51,24 @@ export const Footer: React.FC = () => {
   ]
 
   return (
-    <footer className="bg-[#F7E9DE] border-t border-[#515559]/15 pt-20 pb-12 relative overflow-hidden">
+    <footer className="bg-[var(--color-bg-main)] border-t border-[var(--color-text-primary)]/15 pt-20 pb-12 relative overflow-hidden">
       {/* Ambient Glow */}
-      <div className="absolute bottom-0 right-0 w-[500px] h-[500px] bg-[#FFBE98]/25 rounded-full blur-[140px] pointer-events-none" />
+      <div className="absolute bottom-0 right-0 w-[500px] h-[500px] bg-[var(--color-accent-primary)]/25 rounded-full blur-[140px] pointer-events-none" />
 
       <Container size="xl">
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-12 pb-16 border-b border-[#515559]/15">
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-12 pb-16 border-b border-[var(--color-text-primary)]/15">
           {/* Brand & Motto Column (4 Cols) */}
           <div className="md:col-span-4 flex flex-col justify-between space-y-6">
             <div className="space-y-4">
               <a href="#" className="inline-block">
-                <span className="font-serif font-bold text-3xl text-[#2A2D30] tracking-tight">
-                  SYNRA<span className="text-[#EA785B]">.</span>
+                <span className="font-serif font-bold text-3xl text-[var(--color-text-heading)] tracking-tight">
+                  SYNRA<span className="text-[var(--color-accent-highlight)]">.</span>
                 </span>
               </a>
-              <Typography variant="h3" className="text-[#2A2D30] font-serif max-w-md">
+              <Typography variant="h3" className="text-[var(--color-text-heading)] font-serif max-w-md">
                 Synergy. Strategy. Results.
               </Typography>
-              <Typography variant="body-md" className="max-w-sm text-[#515559]">
+              <Typography variant="body-md" className="max-w-sm text-[var(--color-text-primary)]">
                 We engineer high-performance web platforms, data-driven digital growth, bespoke AI automation, and commanding brand identities.
               </Typography>
             </div>
@@ -81,7 +81,7 @@ export const Footer: React.FC = () => {
                   href={s.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-10 h-10 rounded-full border border-[#515559]/20 flex items-center justify-center text-[#2A2D30] hover:text-[#EA785B] hover:border-[#EA785B] transition-colors bg-white shadow-sm"
+                  className="w-10 h-10 rounded-full border border-[var(--color-text-primary)]/20 flex items-center justify-center text-[var(--color-text-heading)] hover:text-[var(--color-accent-highlight)] hover:border-[var(--color-accent-highlight)] transition-colors bg-[var(--color-bg-card)] shadow-sm"
                   aria-label={s.name}
                 >
                   {s.icon}
@@ -93,10 +93,10 @@ export const Footer: React.FC = () => {
           {/* Navigation Links Column (2 Cols) */}
           <div className="md:col-span-2 space-y-4">
             <Typography variant="eyebrow">Navigation</Typography>
-            <ul className="space-y-3 font-sans text-sm text-[#515559]">
+            <ul className="space-y-3 font-sans text-sm text-[var(--color-text-primary)]">
               {navLinks.map((item) => (
                 <li key={item.label}>
-                  <a href={item.href} className="hover:text-[#EA785B] transition-colors font-semibold flex items-center gap-1 group">
+                  <a href={item.href} className="hover:text-[var(--color-accent-highlight)] transition-colors font-semibold flex items-center gap-1 group">
                     {item.label}
                     <ArrowUpRight className="w-3 h-3 opacity-0 group-hover:opacity-100 transition-opacity" />
                   </a>
@@ -108,10 +108,10 @@ export const Footer: React.FC = () => {
           {/* Services Column (2 Cols) */}
           <div className="md:col-span-2 space-y-4">
             <Typography variant="eyebrow">Services</Typography>
-            <ul className="space-y-3 font-sans text-sm text-[#515559]">
+            <ul className="space-y-3 font-sans text-sm text-[var(--color-text-primary)]">
               {servicePillars.map((item) => (
                 <li key={item.label}>
-                  <a href={item.href} className="hover:text-[#EA785B] transition-colors font-semibold flex items-center gap-1 group">
+                  <a href={item.href} className="hover:text-[var(--color-accent-highlight)] transition-colors font-semibold flex items-center gap-1 group">
                     {item.label}
                     <ArrowUpRight className="w-3 h-3 opacity-0 group-hover:opacity-100 transition-opacity" />
                   </a>
@@ -123,10 +123,10 @@ export const Footer: React.FC = () => {
           {/* Social Links Text Column (2 Cols) */}
           <div className="md:col-span-2 space-y-4">
             <Typography variant="eyebrow">Social</Typography>
-            <ul className="space-y-3 font-sans text-sm text-[#515559]">
+            <ul className="space-y-3 font-sans text-sm text-[var(--color-text-primary)]">
               {socialLinks.map((item) => (
                 <li key={item.name}>
-                  <a href={item.href} target="_blank" rel="noopener noreferrer" className="hover:text-[#EA785B] transition-colors font-semibold flex items-center gap-1 group">
+                  <a href={item.href} target="_blank" rel="noopener noreferrer" className="hover:text-[var(--color-accent-highlight)] transition-colors font-semibold flex items-center gap-1 group">
                     {item.name}
                     <ArrowUpRight className="w-3 h-3 opacity-0 group-hover:opacity-100 transition-opacity" />
                   </a>
@@ -138,9 +138,9 @@ export const Footer: React.FC = () => {
           {/* Direct Inquiries Column (2 Cols) */}
           <div className="md:col-span-2 space-y-4">
             <Typography variant="eyebrow">Inquiries</Typography>
-            <div className="space-y-3 font-sans text-sm text-[#515559]">
-              <p className="text-[#2A2D30] font-semibold">{SITE_META.email}</p>
-              <p className="text-xs text-[#515559]">Global Remote Studio</p>
+            <div className="space-y-3 font-sans text-sm text-[var(--color-text-primary)]">
+              <p className="text-[var(--color-text-heading)] font-semibold">{SITE_META.email}</p>
+              <p className="text-xs text-[var(--color-text-primary)]">Global Remote Studio</p>
               <div className="pt-2">
                 <Button variant="secondary" size="sm" showArrow onClick={() => {
                   window.location.href = `mailto:${SITE_META.email}`
@@ -153,19 +153,19 @@ export const Footer: React.FC = () => {
         </div>
 
         {/* Footer Bottom Bar */}
-        <div className="pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-xs font-mono text-[#515559]">
+        <div className="pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-xs font-mono text-[var(--color-text-primary)]">
           <div className="flex items-center gap-2">
-            <Globe className="w-4 h-4 text-[#EA785B]" />
+            <Globe className="w-4 h-4 text-[var(--color-accent-highlight)]" />
             <span>© 2026 SYNRA. All rights reserved.</span>
           </div>
           <div className="flex items-center gap-6 font-semibold">
-            <a href="#" className="hover:text-[#2A2D30] transition-colors">
+            <a href="#" className="hover:text-[var(--color-text-heading)] transition-colors">
               Privacy Policy
             </a>
-            <a href="#" className="hover:text-[#2A2D30] transition-colors">
+            <a href="#" className="hover:text-[var(--color-text-heading)] transition-colors">
               Terms
             </a>
-            <a href="#" className="hover:text-[#2A2D30] transition-colors">
+            <a href="#" className="hover:text-[var(--color-text-heading)] transition-colors">
               System Standards
             </a>
           </div>

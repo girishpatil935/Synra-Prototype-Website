@@ -17,11 +17,11 @@ export const Badge: React.FC<BadgeProps> = ({
   ...props
 }) => {
   const variantStyles: Record<BadgeVariant, string> = {
-    accent: 'bg-[#FFBE98] text-[#2A2D30] border border-[#FFBE98]',
-    secondary: 'bg-[#F0BBB4] text-[#2A2D30] border border-[#F0BBB4]',
-    outline: 'bg-white/80 text-[#515559] border border-[#515559]/20',
-    muted: 'bg-[#FFF7F2] text-[#515559] border border-[#515559]/10',
-    glow: 'bg-[#FFBE98]/90 text-[#2A2D30] border border-[#FFBE98] shadow-sm',
+    accent: 'bg-[var(--color-accent-primary)] text-[var(--color-text-heading)] border border-[var(--color-accent-primary)]',
+    secondary: 'bg-[var(--color-accent-secondary)] text-[var(--color-text-heading)] border border-[var(--color-accent-secondary)]',
+    outline: 'bg-[var(--color-bg-card)]/80 text-[var(--color-text-primary)] border border-[var(--color-text-primary)]/20',
+    muted: 'bg-[var(--color-bg-surface)] text-[var(--color-text-primary)] border border-[var(--color-text-primary)]/10',
+    glow: 'bg-[var(--color-accent-primary)]/90 text-[var(--color-text-heading)] border border-[var(--color-accent-primary)] shadow-sm',
   }
 
   return (
@@ -33,7 +33,7 @@ export const Badge: React.FC<BadgeProps> = ({
       )}
       {...props}
     >
-      {dot && <span className="w-1.5 h-1.5 rounded-full bg-[#EA785B] animate-pulse" />}
+      {dot && <span className="w-1.5 h-1.5 rounded-full bg-[var(--color-accent-highlight)] animate-pulse" />}
       {children}
     </span>
   )

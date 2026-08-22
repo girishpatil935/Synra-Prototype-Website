@@ -1,4 +1,4 @@
-import React, { useState } from 'react'
+import { useState } from 'react'
 import { Header } from '@/components/ui/Header'
 import { HeroSection } from '@/components/hero/HeroSection'
 import { SelectedWorkSection } from '@/components/portfolio/SelectedWorkSection'
@@ -26,7 +26,7 @@ export function App() {
   }
 
   return (
-    <div className="min-h-screen bg-[#F7E9DE] text-[#515559] flex flex-col font-sans selection:bg-[#FFBE98]/40 selection:text-[#2A2D30]">
+    <div className="min-h-screen bg-[var(--color-bg-main)] text-[var(--color-text-primary)] flex flex-col font-sans selection:bg-[var(--color-accent-primary)]/40 selection:text-[var(--color-text-heading)]">
       {/* 1. Navbar Header */}
       <Header onContactClick={handleStartProject} />
 

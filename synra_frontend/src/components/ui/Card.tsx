@@ -17,14 +17,14 @@ export const Card: React.FC<CardProps> = ({
   ...props
 }) => {
   const variantStyles: Record<CardVariant, string> = {
-    default: 'bg-white border border-[#515559]/12 text-[#515559]',
-    surface: 'bg-[#FFF7F2] border border-[#515559]/12 text-[#515559]',
-    glass: 'bg-white/80 backdrop-blur-md border border-[#515559]/12 text-[#515559]',
-    outline: 'bg-transparent border border-[#515559]/20 text-[#515559]',
+    default: 'bg-[var(--color-bg-card)] border border-[var(--color-text-primary)]/12 text-[var(--color-text-primary)]',
+    surface: 'bg-[var(--color-bg-surface)] border border-[var(--color-text-primary)]/12 text-[var(--color-text-primary)]',
+    glass: 'bg-[var(--color-bg-card)]/80 backdrop-blur-md border border-[var(--color-text-primary)]/12 text-[var(--color-text-primary)]',
+    outline: 'bg-transparent border border-[var(--color-text-primary)]/20 text-[var(--color-text-primary)]',
   }
 
   const interactiveStyles = interactive
-    ? 'hover:border-[#FFBE98] hover:shadow-lg hover:-translate-y-1 transition-all duration-300 cursor-pointer'
+    ? 'hover:border-[var(--color-accent-primary)] hover:shadow-lg hover:-translate-y-1 transition-all duration-300 cursor-pointer'
     : ''
 
   return (

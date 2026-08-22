@@ -29,16 +29,16 @@ export const Typography: React.FC<TypographyProps> = ({
   const Component = as || getDefaultElement(variant)
 
   const variantStyles: Record<TypographyVariant, string> = {
-    'display-2xl': 'font-serif font-bold text-6xl sm:text-7xl md:text-8xl lg:text-[104px] tracking-tight leading-[0.95] text-[#2A2D30]',
-    'display-xl': 'font-serif font-bold text-5xl sm:text-6xl md:text-7xl tracking-tight leading-[1.0] text-[#2A2D30]',
-    h1: 'font-serif font-bold text-4xl sm:text-5xl md:text-6xl tracking-tight text-[#2A2D30]',
-    h2: 'font-serif font-bold text-3xl sm:text-4xl md:text-5xl tracking-tight text-[#2A2D30]',
-    h3: 'font-serif font-bold text-2xl sm:text-3xl text-[#2A2D30]',
-    h4: 'font-serif font-bold text-xl sm:text-2xl text-[#2A2D30]',
-    'body-lg': 'font-sans text-lg sm:text-xl font-normal text-[#515559] leading-relaxed',
-    'body-md': 'font-sans text-base text-[#515559] leading-relaxed',
-    'body-sm': 'font-sans text-sm text-[#515559] leading-relaxed',
-    eyebrow: 'font-mono text-xs uppercase tracking-widest text-[#515559] font-semibold',
+    'display-2xl': 'font-serif font-bold text-6xl sm:text-7xl md:text-8xl lg:text-[104px] tracking-tight leading-[0.95] text-[var(--color-text-heading)]',
+    'display-xl': 'font-serif font-bold text-5xl sm:text-6xl md:text-7xl tracking-tight leading-[1.0] text-[var(--color-text-heading)]',
+    h1: 'font-serif font-bold text-4xl sm:text-5xl md:text-6xl tracking-tight text-[var(--color-text-heading)]',
+    h2: 'font-serif font-bold text-3xl sm:text-4xl md:text-5xl tracking-tight text-[var(--color-text-heading)]',
+    h3: 'font-serif font-bold text-2xl sm:text-3xl text-[var(--color-text-heading)]',
+    h4: 'font-serif font-bold text-xl sm:text-2xl text-[var(--color-text-heading)]',
+    'body-lg': 'font-sans text-lg sm:text-xl font-normal text-[var(--color-text-primary)] leading-relaxed',
+    'body-md': 'font-sans text-base text-[var(--color-text-primary)] leading-relaxed',
+    'body-sm': 'font-sans text-sm text-[var(--color-text-primary)] leading-relaxed',
+    eyebrow: 'font-mono text-xs uppercase tracking-widest text-[var(--color-text-primary)] font-semibold',
   }
 
   return (

@@ -23,19 +23,19 @@ export const Button: React.FC<ButtonProps> = ({
   ...props
 }) => {
   const baseStyles =
-    'inline-flex items-center justify-center font-sans font-semibold transition-all duration-300 rounded-full focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FFBE98] cursor-pointer disabled:opacity-50 disabled:pointer-events-none'
+    'inline-flex items-center justify-center font-sans font-semibold transition-all duration-300 rounded-full focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-accent-primary)] cursor-pointer disabled:opacity-50 disabled:pointer-events-none'
 
   const variantStyles: Record<ButtonVariant, string> = {
     primary:
-      'bg-[#FFBE98] text-[#2A2D30] hover:bg-[#EA785B] hover:text-white shadow-sm hover:shadow-md hover:-translate-y-0.5 border border-[#FFBE98]',
+      'bg-[var(--color-accent-primary)] text-[var(--color-text-heading)] hover:bg-[var(--color-accent-highlight)] hover:text-white shadow-sm hover:shadow-md hover:-translate-y-0.5 border border-[var(--color-accent-primary)]',
     secondary:
-      'bg-white text-[#2A2D30] hover:bg-[#FFF7F2] border border-[#515559]/20 shadow-sm hover:border-[#FFBE98]',
+      'bg-[var(--color-bg-card)] text-[var(--color-text-heading)] hover:bg-[var(--color-bg-surface)] border border-[var(--color-text-primary)]/20 shadow-sm hover:shadow-md hover:border-[var(--color-accent-primary)] hover:-translate-y-0.5',
     outline:
-      'bg-transparent text-[#2A2D30] border border-[#515559]/30 hover:border-[#EA785B] hover:text-[#EA785B] hover:bg-white/60',
+      'bg-transparent text-[var(--color-text-heading)] border border-[var(--color-text-primary)]/30 hover:border-[var(--color-accent-highlight)] hover:text-[var(--color-accent-highlight)] hover:bg-[var(--color-bg-card)]/60 hover:-translate-y-0.5',
     ghost:
-      'bg-transparent text-[#515559] hover:text-[#2A2D30] hover:bg-white/50',
+      'bg-transparent text-[var(--color-text-primary)] hover:text-[var(--color-text-heading)] hover:bg-[var(--color-bg-card)]/50 hover:-translate-y-0.5',
     link:
-      'bg-transparent text-[#2A2D30] hover:text-[#EA785B] p-0 underline-offset-4 hover:underline',
+      'bg-transparent text-[var(--color-text-heading)] hover:text-[var(--color-accent-highlight)] p-0 underline-offset-4 hover:underline',
   }
 
   const sizeStyles: Record<ButtonSize, string> = {

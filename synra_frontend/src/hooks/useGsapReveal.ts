@@ -1,4 +1,4 @@
-import { useEffect, useRef, RefObject } from 'react'
+import { useEffect, useRef, type RefObject } from 'react'
 import gsap from 'gsap'
 
 interface GsapRevealOptions {
@@ -30,6 +30,10 @@ export function useGsapReveal<T extends HTMLElement = HTMLDivElement>(
   useEffect(() => {
     const el = elementRef.current
     if (!el) return
+
+    // Bail out if user prefers reduced motion
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    if (prefersReducedMotion) return
 
     const children = el.children.length > 0 ? Array.from(el.children) : [el]
 

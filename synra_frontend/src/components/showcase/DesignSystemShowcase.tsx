@@ -4,7 +4,6 @@ import { Typography } from '@/components/ui/Typography'
 import { Button } from '@/components/ui/Button'
 import { Card } from '@/components/ui/Card'
 import { Badge } from '@/components/ui/Badge'
-import { useGsapReveal } from '@/hooks/useGsapReveal'
 import {
   Sparkles,
   Layers,
@@ -23,7 +22,6 @@ import {
 
 export const DesignSystemShowcase: React.FC = () => {
   const [activeTab, setActiveTab] = useState<'overview' | 'typography' | 'buttons' | 'cards' | 'grid'>('overview')
-  const revealRef = useGsapReveal<HTMLDivElement>({ stagger: 0.15, duration: 0.9 })
 
   const servicesSample = [
     {

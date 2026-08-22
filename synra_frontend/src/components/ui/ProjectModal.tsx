@@ -47,15 +47,15 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ isOpen, onClose }) =
   }
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 bg-[#2A2D30]/60 backdrop-blur-md animate-in fade-in duration-200">
+    <div className="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 bg-[var(--color-text-heading)]/60 backdrop-blur-md animate-in fade-in duration-200">
       <div
-        className="relative w-full max-w-2xl bg-[#FFF7F2] border border-[#515559]/20 rounded-3xl p-6 sm:p-10 shadow-2xl overflow-hidden max-h-[90vh] overflow-y-auto"
+        className="relative w-full max-w-2xl bg-[var(--color-bg-surface)] border border-[var(--color-text-primary)]/20 rounded-3xl p-6 sm:p-10 shadow-2xl overflow-hidden max-h-[90vh] overflow-y-auto"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Close Button */}
         <button
           onClick={onClose}
-          className="absolute top-6 right-6 p-2 rounded-full border border-[#515559]/20 text-[#2A2D30] hover:bg-[#FFBE98] transition-colors focus:outline-none focus:ring-2 focus:ring-[#FFBE98]"
+          className="absolute top-6 right-6 p-2 rounded-full border border-[var(--color-text-primary)]/20 text-[var(--color-text-heading)] hover:bg-[var(--color-accent-primary)] transition-colors focus:outline-none focus:ring-2 focus:ring-[var(--color-accent-primary)] cursor-pointer"
           aria-label="Close Modal"
         >
           <X className="w-5 h-5" />
@@ -68,12 +68,12 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ isOpen, onClose }) =
                 <Badge variant="accent" dot>
                   BUSINESS GROWTH INTAKE
                 </Badge>
-                <span className="font-mono text-xs text-[#515559] font-semibold">SYNRA STUDIO</span>
+                <span className="font-mono text-xs text-[var(--color-text-primary)] font-semibold">SYNRA STUDIO</span>
               </div>
-              <h3 className="font-serif font-bold text-3xl sm:text-4xl text-[#2A2D30]">
+              <h3 className="font-serif font-bold text-3xl sm:text-4xl text-[var(--color-text-heading)]">
                 Grow Your Business With SYNRA
               </h3>
-              <p className="font-sans text-sm text-[#515559]">
+              <p className="font-sans text-sm text-[var(--color-text-primary)]">
                 Tell us about your business goals. We reply within 24 hours with a practical growth strategy and project roadmap.
               </p>
             </div>
@@ -81,7 +81,7 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ isOpen, onClose }) =
             <form onSubmit={handleSubmit} className="space-y-6 pt-2">
               {/* Service Selection */}
               <div className="space-y-3">
-                <label className="font-mono text-xs uppercase tracking-wider text-[#515559] block font-semibold">
+                <label className="font-mono text-xs uppercase tracking-wider text-[var(--color-text-primary)] block font-semibold">
                   What growth services does your business need?
                 </label>
                 <div className="flex flex-wrap gap-2">
@@ -94,8 +94,8 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ isOpen, onClose }) =
                         onClick={() => toggleService(s)}
                         className={`px-4 py-2 rounded-full font-sans text-xs font-semibold transition-all duration-200 border cursor-pointer ${
                           isSelected
-                            ? 'bg-[#FFBE98] border-[#FFBE98] text-[#2A2D30] shadow-sm'
-                            : 'bg-white border-[#515559]/20 text-[#515559] hover:bg-[#F7E9DE]'
+                            ? 'bg-[var(--color-accent-primary)] border-[var(--color-accent-primary)] text-[var(--color-text-heading)] shadow-sm'
+                            : 'bg-[var(--color-bg-card)] border-[var(--color-text-primary)]/20 text-[var(--color-text-primary)] hover:bg-[var(--color-bg-main)]'
                         }`}
                       >
                         {s}
@@ -107,7 +107,7 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ isOpen, onClose }) =
 
               {/* Email Input */}
               <div className="space-y-2">
-                <label className="font-mono text-xs uppercase tracking-wider text-[#515559] block font-semibold">
+                <label className="font-mono text-xs uppercase tracking-wider text-[var(--color-text-primary)] block font-semibold">
                   Your Work / Business Email
                 </label>
                 <input
@@ -116,13 +116,13 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ isOpen, onClose }) =
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   placeholder="name@yourbusiness.com"
-                  className="w-full px-4 py-3 rounded-2xl bg-white border border-[#515559]/20 text-[#2A2D30] placeholder-[#515559]/60 font-sans text-sm focus:outline-none focus:ring-2 focus:ring-[#FFBE98] shadow-sm"
+                  className="w-full px-4 py-3 rounded-2xl bg-[var(--color-bg-card)] border border-[var(--color-text-primary)]/20 text-[var(--color-text-heading)] placeholder-[var(--color-text-primary)]/60 font-sans text-sm focus:outline-none focus:ring-2 focus:ring-[var(--color-accent-primary)] shadow-sm"
                 />
               </div>
 
               {/* Project Brief Details */}
               <div className="space-y-2">
-                <label className="font-mono text-xs uppercase tracking-wider text-[#515559] block font-semibold">
+                <label className="font-mono text-xs uppercase tracking-wider text-[var(--color-text-primary)] block font-semibold">
                   Business Context & Timeline
                 </label>
                 <textarea
@@ -130,13 +130,13 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ isOpen, onClose }) =
                   value={details}
                   onChange={(e) => setDetails(e.target.value)}
                   placeholder="Tell us about your business, current website (if any), target customers, or growth goals..."
-                  className="w-full px-4 py-3 rounded-2xl bg-white border border-[#515559]/20 text-[#2A2D30] placeholder-[#515559]/60 font-sans text-sm focus:outline-none focus:ring-2 focus:ring-[#FFBE98] shadow-sm resize-none"
+                  className="w-full px-4 py-3 rounded-2xl bg-[var(--color-bg-card)] border border-[var(--color-text-primary)]/20 text-[var(--color-text-heading)] placeholder-[var(--color-text-primary)]/60 font-sans text-sm focus:outline-none focus:ring-2 focus:ring-[var(--color-accent-primary)] shadow-sm resize-none"
                 />
               </div>
 
               <div className="pt-2 flex flex-col sm:flex-row items-center justify-between gap-4">
-                <span className="font-mono text-xs text-[#515559]">
-                  Direct email: <strong className="text-[#2A2D30]">{SITE_META.email}</strong>
+                <span className="font-mono text-xs text-[var(--color-text-primary)]">
+                  Direct email: <strong className="text-[var(--color-text-heading)]">{SITE_META.email}</strong>
                 </span>
                 <Button variant="primary" size="md" showArrow type="submit" className="w-full sm:w-auto">
                   Submit Inquiry
@@ -147,15 +147,15 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ isOpen, onClose }) =
         ) : (
           /* Confirmation Submission State */
           <div className="text-center py-8 space-y-6">
-            <div className="w-16 h-16 rounded-full bg-[#FFBE98] border border-[#FFBE98] flex items-center justify-center text-[#2A2D30] mx-auto shadow-sm">
-              <CheckCircle2 className="w-8 h-8 text-[#2A2D30]" />
+            <div className="w-16 h-16 rounded-full bg-[var(--color-accent-primary)] border border-[var(--color-accent-primary)] flex items-center justify-center text-[var(--color-text-heading)] mx-auto shadow-sm">
+              <CheckCircle2 className="w-8 h-8 text-[var(--color-text-heading)]" />
             </div>
             <div className="space-y-2">
-              <h3 className="font-serif font-bold text-3xl text-[#2A2D30]">
+              <h3 className="font-serif font-bold text-3xl text-[var(--color-text-heading)]">
                 Inquiry Received
               </h3>
-              <p className="font-sans text-sm text-[#515559] max-w-md mx-auto">
-                Thank you for contacting SYNRA. Our growth team will review your business goals and reach out at <strong className="text-[#2A2D30]">{email}</strong> within 24 hours.
+              <p className="font-sans text-sm text-[var(--color-text-primary)] max-w-md mx-auto">
+                Thank you for contacting SYNRA. Our growth team will review your business goals and reach out at <strong className="text-[var(--color-text-heading)]">{email}</strong> within 24 hours.
               </p>
             </div>
 
